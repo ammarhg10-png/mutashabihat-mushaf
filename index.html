@@ -164,9 +164,10 @@ function cleanMatchPhrase(s){return String(s||'').replace(/[.…]+/g,' ').replac
 function quranAyahHtml(a,target){
  let text=escapeMushaf(a.text);
  if(target && Number(a.numberInSurah)===Number(target.ayah) && Number(a.surah?.number)===Number(target.surahNumber)){
-   const phrase=cleanMatchPhrase(target.phrase);
-   if(phrase && norm(a.text).includes(norm(phrase))) text=highlight(a.text,phrase);
-   else if(phrase) text+='<div class="status">لم يتطابق عنوان المتشابه حرفيًا مع نص الآية؛ لم نلوّن كلمة بالتخمين.</div>';
+   const candidates=[cleanMatchPhrase(target.phrase),cleanMatchPhrase(target.excerpt).split(' ').slice(0,6).join(' ')].filter(Boolean);
+   const match=candidates.find(p=>p.length>1&&norm(a.text).includes(norm(p)));
+   if(match) text=highlight(a.text,match);
+   else text+='<div class="status">لم نتمكن من مطابقة العبارة مع نص الآية حرفيًا؛ لم نلوّن كلمة بالتخمين.</div>';
  }
  return '<p class="mushaf-ayah">'+text+' <span class="verse-number">'+a.numberInSurah+'</span></p>';
 }
@@ -211,9 +212,18 @@ async function openReferenceInMushaf(groupId,refIndex){
    const r=await fetch('https://api.alquran.cloud/v1/ayah/'+surahNumber+':'+Number(ref.ayah)+'/quran-uthmani');
    if(!r.ok)throw new Error('Ayah lookup failed');
    const d=await r.json();
-   if(!d.data||!d.data.page||!d.data.surah)throw new Error('Invalid ayah data');
+   if(!d.data||!d.data.page||!d.data.surah||!d.data.text)throw new Error('Invalid ayah data');
+   const verseNorm=norm(d.data.text);
+   const fragments=String(ref.excerpt||'').split(/[.…]+/).map(x=>norm(x)).filter(x=>x.length>=7);
+   const verifiedFragment=fragments.some(x=>verseNorm.includes(x)) ||
+     fragments.some(x=>{const words=x.split(' ').filter(Boolean);for(let i=0;i<=words.length-3;i++){const tri=words.slice(i,i+3).join(' ');if(tri.length>=8&&verseNorm.includes(tri))return true;}return false;});
+   if(!verifiedFragment){
+     $('viewerStatus').textContent='توقّفنا عن فتح الإحالة: المقتطف المسجل لا يطابق نص الآية في مصدر المصحف. هذه الإحالة تحتاج مراجعة يدوية.';
+     document.getElementById('mushafViewer').scrollIntoView({behavior:'smooth',block:'start'});
+     return;
+   }
    const page=Number(d.data.page);
-   const target={surahNumber,ayah:Number(ref.ayah),surahName:ref.surah,phrase:group.heading};
+   const target={surahNumber,ayah:Number(ref.ayah),surahName:ref.surah,phrase:group.heading,excerpt:ref.excerpt};
    await loadMushafSpread(page+8,target);
    document.getElementById('mushafViewer').scrollIntoView({behavior:'smooth',block:'start'});
  }catch(e){
