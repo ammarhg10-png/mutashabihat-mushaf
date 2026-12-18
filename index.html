@@ -34,7 +34,15 @@ button{font:inherit;cursor:pointer;border:0}.btn{background:var(--green);color:#
 .empty{text-align:center;color:var(--muted);padding:24px}
 footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid var(--border)}
 @media(max-width:650px){header{padding:30px 12px}.card{padding:15px}.ayah-text{font-size:1.35rem}.muta-group{padding:12px}}
-.mushaf-spread{display:grid;grid-template-columns:1fr 1fr;gap:14px}.mushaf-page{background:#fffdf8;border:1px solid #e5dac0;border-top:4px solid var(--green);border-radius:14px;padding:16px}.mushaf-page h3{text-align:center;color:var(--green);margin:0 0 12px;border-bottom:1px solid #e5dac0;padding-bottom:8px}.mushaf-ayah{font-size:1.2rem;line-height:2.15;text-align:justify;margin:0 0 9px;color:#263238}.mushaf-ayah .verse-number{display:inline-flex;vertical-align:middle;width:28px;height:28px;min-width:28px;font-size:.8rem;margin:0 4px}.mushaf-surah{color:var(--green);font-weight:900;text-align:center;margin:10px 0}.mushaf-page-footer{text-align:center;color:var(--gold);font-weight:800;margin-top:10px;border-top:1px solid #e5dac0;padding-top:7px}@media(max-width:760px){.mushaf-spread{grid-template-columns:1fr}.mushaf-ayah{font-size:1.3rem}}</style>
+.mushaf-spread{display:grid;grid-template-columns:1fr 1fr;gap:14px}.mushaf-page{background:#fffdf8;border:1px solid #e5dac0;border-top:4px solid var(--green);border-radius:14px;padding:16px}.mushaf-page h3{text-align:center;color:var(--green);margin:0 0 12px;border-bottom:1px solid #e5dac0;padding-bottom:8px}.mushaf-ayah{font-size:1.2rem;line-height:2.15;text-align:justify;margin:0 0 9px;color:#263238}.mushaf-ayah .verse-number{display:inline-flex;vertical-align:middle;width:28px;height:28px;min-width:28px;font-size:.8rem;margin:0 4px}.mushaf-surah{color:var(--green);font-weight:900;text-align:center;margin:10px 0}.mushaf-page-footer{text-align:center;color:var(--gold);font-weight:800;margin-top:10px;border-top:1px solid #e5dac0;padding-top:7px}@media(max-width:760px){.mushaf-spread{grid-template-columns:1fr}.mushaf-ayah{font-size:1.3rem}}
+.ocr-warning{background:#fff8e8;border:1px solid #e5d3a6;border-radius:12px;padding:12px;color:#715a25;font-size:.9rem;margin:10px 0}
+.ocr-page-card{background:#fffdf8;border:1px solid #e5dac0;border-right:5px solid #b8860b;border-radius:14px;padding:14px;margin:12px 0}
+.ocr-page-card h3{margin:0 0 8px;color:var(--green);font-size:1.15rem}
+.ocr-raw{white-space:pre-wrap;overflow-wrap:anywhere;line-height:2;font-size:1rem;color:#303b3d;margin:8px 0}
+.ocr-page-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.ref-open-btn{margin-top:8px;padding:6px 12px;font-size:.9rem}
+.ayah-mark{color:#c40018;background:#ffe4e7;border-radius:4px;font-weight:900;padding:0 2px}
+</style>
 </head>
 <body>
 <header><h1>مصحف المتشابهات</h1><p>بحث في المتشابهات القرآنية — اعتمادًا على هوامش كتاب الزهروان</p></header>
@@ -48,6 +56,14 @@ footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid va
 <section class="card">
 <div class="search" style="align-items:center;justify-content:space-between"><h2 style="border:0;margin:0;padding:0">مجموعات المتشابهات</h2><span id="mCount" class="result-count">0 مجموعة</span></div>
 <div id="mResults" class="muta-results"><div class="empty">يتم تحميل البيانات...</div></div>
+</section>
+<section class="card" id="allNotesSearch">
+<h2>البحث في جميع صفحات المتشابهات</h2>
+<p class="status">بحث شامل في نصوص الهوامش المستخرجة من صفحات المصدر 9–612.</p>
+<div class="ocr-warning"><b>تنبيه الدقة:</b> هذا النص مستخرج آليًا من صور الصفحات، وقد يخطئ في الحروف أو أرقام الآيات. نستخدمه للعثور على موضع المعلومة في المصدر فقط، ولا نعتبره نصًا قرآنيًا معتمدًا ولا نلوّن آية بناءً عليه قبل المراجعة.</div>
+<div class="search"><input id="ocrQuery" type="search" placeholder="ابحث في جميع الهوامش..."><button class="btn" id="ocrSearchBtn">بحث شامل</button><button class="btn gold" id="ocrClearBtn">مسح</button></div>
+<div id="ocrStatus" class="status">بيانات OCR الكاملة لم تُحمّل بعد.</div>
+<div id="ocrResults"><div class="empty">اكتب كلمة أو عبارة ثم اضغط «بحث شامل».</div></div>
 </section>
 <section class="card" id="mushafViewer">
 <h2>عارض صفحات المصحف</h2>
@@ -113,7 +129,7 @@ function renderMuta(){
    $('mResults').innerHTML='<div class="empty">'+(pageRecord?'هذه الصفحة لم تُفرّغ متشابهاتها بعد.':'لا توجد نتائج مطابقة في البيانات المفرغة.')+'</div>';
    return;
  }
- $('mResults').innerHTML=arr.map(g=>'<article class="muta-group"><h3>'+esc(g.heading)+'</h3><div class="muta-meta">'+esc(g.type)+' · صفحة المصدر PDF '+g.sourcePdfPage+' · صفحة المصحف '+g.mushafPage+' · '+g.references.length+' موضع</div><div class="ref-list">'+g.references.map(r=>'<div class="ref-item"><strong>سورة '+esc(r.surah)+' — الآية '+r.ayah+'</strong><div class="ref-excerpt">'+esc(r.excerpt)+'</div></div>').join('')+'</div></article>').join('');
+ $('mResults').innerHTML=arr.map(g=>'<article class="muta-group"><h3>'+esc(g.heading)+'</h3><div class="muta-meta">'+esc(g.type)+' · صفحة المصدر PDF '+g.sourcePdfPage+' · صفحة المصحف '+g.mushafPage+' · '+g.references.length+' موضع</div><div class="ref-list">'+g.references.map((r,i)=>'<div class="ref-item"><strong>سورة '+esc(r.surah)+' — الآية '+r.ayah+'</strong><div class="ref-excerpt">'+esc(r.excerpt)+'</div><button class="btn ref-open-btn" data-open-ref="1" data-gid="'+esc(g.id)+'" data-ridx="'+i+'">عرض الآية في المصحف</button></div>').join('')+'</div></article>').join('');
 }
 $('mSearch').onclick=renderMuta;$('mQuery').addEventListener('keydown',e=>{if(e.key==='Enter')renderMuta()});$('mClear').onclick=()=>{$('mQuery').value='';$('sourcePage').value='';$('groupType').value='';renderMuta()};$('showAll').onclick=()=>{$('mQuery').value='';$('sourcePage').value='';$('groupType').value='';renderMuta()};
 $('sourcePage').onchange=renderMuta;$('groupType').onchange=renderMuta;
@@ -141,41 +157,111 @@ $('legend').innerHTML=legendFallback.symbols.map(x=>'<article class="legend-item
 renderMuta();
 let currentSourcePdfPage=9;
 function escapeMushaf(s){return esc(s)}
-function renderMushafPage(pageNumber,ayahs){
+
+const SURAH_NUMBERS={'الفاتحة':1,'البقرة':2,'آل عمران':3,'النساء':4,'المائدة':5,'الأنعام':6,'الأعراف':7,'الأنفال':8,'التوبة':9,'يونس':10,'هود':11,'يوسف':12,'الرعد':13,'إبراهيم':14,'الحجر':15,'النحل':16,'الإسراء':17,'الكهف':18,'مريم':19,'طه':20,'الأنبياء':21,'الحج':22,'المؤمنون':23,'النور':24,'الفرقان':25,'الشعراء':26,'النمل':27,'القصص':28,'العنكبوت':29,'الروم':30,'لقمان':31,'السجدة':32,'الأحزاب':33,'سبأ':34,'فاطر':35,'يس':36,'الصافات':37,'ص':38,'الزمر':39,'غافر':40,'فصلت':41,'الشورى':42,'الزخرف':43,'الدخان':44,'الجاثية':45,'الأحقاف':46,'محمد':47,'الفتح':48,'الحجرات':49,'ق':50,'الذاريات':51,'الطور':52,'النجم':53,'القمر':54,'الرحمن':55,'الواقعة':56,'الحديد':57,'المجادلة':58,'الحشر':59,'الممتحنة':60,'الصف':61,'الجمعة':62,'المنافقون':63,'التغابن':64,'الطلاق':65,'التحريم':66,'الملك':67,'القلم':68,'الحاقة':69,'المعارج':70,'نوح':71,'الجن':72,'المزمل':73,'المدثر':74,'القيامة':75,'الإنسان':76,'المرسلات':77,'النبأ':78,'النازعات':79,'عبس':80,'التكوير':81,'الانفطار':82,'المطففين':83,'الانشقاق':84,'البروج':85,'الطارق':86,'الأعلى':87,'الغاشية':88,'الفجر':89,'البلد':90,'الشمس':91,'الليل':92,'الضحى':93,'الشرح':94,'التين':95,'العلق':96,'القدر':97,'البينة':98,'الزلزلة':99,'العاديات':100,'القارعة':101,'التكاثر':102,'العصر':103,'الهمزة':104,'الفيل':105,'قريش':106,'الماعون':107,'الكوثر':108,'الكافرون':109,'النصر':110,'المسد':111,'الإخلاص':112,'الفلق':113,'الناس':114};
+let currentSourcePdfPage=9;
+function cleanMatchPhrase(s){return String(s||'').replace(/[.…]+/g,' ').replace(/[(){}\[\]]/g,' ').replace(/\s+/g,' ').trim()}
+function quranAyahHtml(a,target){
+ let text=escapeMushaf(a.text);
+ if(target && Number(a.numberInSurah)===Number(target.ayah) && Number(a.surah?.number)===Number(target.surahNumber)){
+   const phrase=cleanMatchPhrase(target.phrase);
+   if(phrase && norm(a.text).includes(norm(phrase))) text=highlight(a.text,phrase);
+   else if(phrase) text+='<div class="status">لم يتطابق عنوان المتشابه حرفيًا مع نص الآية؛ لم نلوّن كلمة بالتخمين.</div>';
+ }
+ return '<p class="mushaf-ayah">'+text+' <span class="verse-number">'+a.numberInSurah+'</span></p>';
+}
+function renderMushafPage(pageNumber,ayahs,target){
  let output='',lastSurah='';
  for(const a of ayahs){
    const sn=a.surah?.name||'';
    if(sn!==lastSurah){output+='<div class="mushaf-surah">'+escapeMushaf(sn)+'</div>';lastSurah=sn;}
-   output+='<p class="mushaf-ayah">'+escapeMushaf(a.text)+' <span class="verse-number">'+a.numberInSurah+'</span></p>';
+   output+=quranAyahHtml(a,target);
  }
  return '<article class="mushaf-page"><h3>صفحة المصحف '+pageNumber+'</h3>'+output+'<div class="mushaf-page-footer">'+pageNumber+'</div></article>';
 }
-async function loadMushafSpread(sourcePdfPage){
+async function loadMushafSpread(sourcePdfPage,target=null){
  const input=$('viewerSourcePage');
  const n=Math.max(9,Math.min(612,Number(sourcePdfPage)||9));
  currentSourcePdfPage=n;input.value=n;
- const mushafPage=n-8;
+ const mushafPage=Math.max(1,Math.min(604,n-8));
  $('viewerStatus').textContent='جارٍ تحميل صفحة المصحف '+mushafPage+' والصفحة التالية...';
- $('mushafSpread').innerHTML='<div class="empty">جارٍ تحميل الصفحتين بالتشكيل العثماني...</div>';
+ $('mushafSpread').innerHTML='<div class="empty">جارٍ تحميل الصفحتين بالنص العثماني...</div>';
  try{
    const pages=[mushafPage,Math.min(604,mushafPage+1)];
    const responses=await Promise.all(pages.map(p=>fetch('https://api.alquran.cloud/v1/page/'+p+'/quran-uthmani')));
    if(responses.some(r=>!r.ok)) throw new Error('HTTP error');
    const payloads=await Promise.all(responses.map(r=>r.json()));
    if(payloads.some(x=>!x.data||!Array.isArray(x.data.ayahs))) throw new Error('Bad Quran page response');
-   const pageOne=renderMushafPage(mushafPage,payloads[0].data.ayahs);
-   const pageTwo=mushafPage<604?renderMushafPage(mushafPage+1,payloads[1].data.ayahs):'<article class="mushaf-page"><div class="empty">هذه آخر صفحة في المصحف.</div></article>';
+   const pageOne=renderMushafPage(mushafPage,payloads[0].data.ayahs,target);
+   const pageTwo=mushafPage<604?renderMushafPage(mushafPage+1,payloads[1].data.ayahs,null):'<article class="mushaf-page"><div class="empty">هذه آخر صفحة في المصحف.</div></article>';
    $('mushafSpread').innerHTML='<div class="mushaf-spread">'+pageOne+pageTwo+'</div>';
-   $('viewerStatus').textContent='صفحة PDF '+n+' تقابل صفحة المصحف '+mushafPage+'، وتليها صفحة '+Math.min(604,mushafPage+1)+'.';
+   $('viewerStatus').textContent='صفحة المصحف '+mushafPage+' والصفحة التالية. '+(target?'موضع البحث: سورة '+target.surahName+'، الآية '+target.ayah+'.':'');
  }catch(e){
    $('viewerStatus').textContent='تعذر تحميل الصفحتين. تحقق من اتصال الإنترنت وحاول مرة أخرى.';
    $('mushafSpread').innerHTML='<div class="empty">لم نتمكن من جلب نص المصحف من المصدر حاليًا.</div>';
  }
 }
+async function openReferenceInMushaf(groupId,refIndex){
+ const group=mutaGroups.find(g=>g.id===groupId),ref=group?.references?.[Number(refIndex)];
+ if(!group||!ref)return;
+ const surahNumber=SURAH_NUMBERS[String(ref.surah||'').replace(/^سورة\s+/,'').trim()];
+ if(!surahNumber){alert('تعذر تحديد رقم السورة من بيانات الإحالة؛ لم نفتح صفحة بالتخمين.');return}
+ $('viewerStatus').textContent='جارٍ تحديد صفحة الآية من بيانات المصحف...';
+ try{
+   const r=await fetch('https://api.alquran.cloud/v1/ayah/'+surahNumber+':'+Number(ref.ayah)+'/quran-uthmani');
+   if(!r.ok)throw new Error('Ayah lookup failed');
+   const d=await r.json();
+   if(!d.data||!d.data.page||!d.data.surah)throw new Error('Invalid ayah data');
+   const page=Number(d.data.page);
+   const target={surahNumber,ayah:Number(ref.ayah),surahName:ref.surah,phrase:group.heading};
+   await loadMushafSpread(page+8,target);
+   document.getElementById('mushafViewer').scrollIntoView({behavior:'smooth',block:'start'});
+ }catch(e){
+   $('viewerStatus').textContent='تعذر التحقق من صفحة الآية عبر مصدر المصحف. لم نعرض صفحة تقديرية.';
+ }
+}
+$('mResults').addEventListener('click',e=>{
+ const b=e.target.closest('[data-open-ref]');
+ if(!b)return;
+ openReferenceInMushaf(b.dataset.gid,b.dataset.ridx);
+});
 $('openSourcePage').onclick=()=>loadMushafSpread($('viewerSourcePage').value);
 $('prevSourcePage').onclick=()=>loadMushafSpread(currentSourcePdfPage-1);
 $('nextSourcePage').onclick=()=>loadMushafSpread(currentSourcePdfPage+1);
 $('viewerSourcePage').addEventListener('keydown',e=>{if(e.key==='Enter')loadMushafSpread(e.target.value)});
+
+let ocrPagesCache=null,ocrLoading=null;
+async function loadOcrPages(){
+ if(ocrPagesCache)return ocrPagesCache;
+ if(ocrLoading)return ocrLoading;
+ ocrLoading=(async()=>{
+   $('ocrStatus').textContent='جارٍ تحميل تفريغ الصفحات الـ604...';
+   const response=await fetch('./data/ocr-pages.json.gz.b64',{cache:'force-cache'});
+   if(!response.ok)throw new Error('OCR data file not found');
+   const b64=(await response.text()).trim();
+   const binary=atob(b64),bytes=new Uint8Array(binary.length);
+   for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+   if(!('DecompressionStream' in window))throw new Error('المتصفح لا يدعم فك ضغط بيانات التفريغ');
+   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+   const text=await new Response(stream).text();
+   ocrPagesCache=JSON.parse(text);
+   $('ocrStatus').textContent='تم تحميل '+ocrPagesCache.length+' صفحة من تفريغ OCR الأولي. النص غير معتمد قبل المراجعة.';
+   return ocrPagesCache;
+ })();
+ try{return await ocrLoading}catch(e){ocrLoading=null;$('ocrStatus').textContent='تعذر تحميل بيانات التفريغ الشامل: '+e.message;throw e}
+}
+function renderOcrMatches(rows,q){
+ const filtered=rows.filter(x=>norm((x[1]||'')+' '+(x[2]||'')).includes(norm(q)));
+ $('ocrStatus').textContent='ظهرت '+filtered.length+' صفحة مصدر مطابقة من أصل '+rows.length+' صفحة.';
+ const limited=filtered.slice(0,40);
+ $('ocrResults').innerHTML=limited.length?limited.map(x=>'<article class="ocr-page-card"><h3>صفحة المصدر PDF '+x[0]+' — صفحة المصحف '+(x[0]-8)+'</h3><div class="ocr-raw"><b>الهامش الجانبي:</b> '+highlight(x[1]||'',q)+'</div><div class="ocr-raw"><b>الهامش السفلي:</b> '+highlight(x[2]||'',q)+'</div><div class="ocr-page-actions"><button class="btn alt" data-open-source="'+x[0]+'">عرض الصفحة المقابلة في المصحف</button></div></article>').join(''):'<div class="empty">لا توجد نتائج في نص OCR الأولي.</div>';
+ if(filtered.length>40)$('ocrStatus').textContent+=' يعرض أول 40 نتيجة فقط.';
+}
+$('ocrSearchBtn').onclick=async()=>{const q=$('ocrQuery').value.trim();if(!q){$('ocrResults').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>';return}try{const rows=await loadOcrPages();renderOcrMatches(rows,q)}catch(e){}};
+$('ocrQuery').addEventListener('keydown',e=>{if(e.key==='Enter')$('ocrSearchBtn').click()});
+$('ocrClearBtn').onclick=()=>{$('ocrQuery').value='';$('ocrResults').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>'};
+$('ocrResults').addEventListener('click',e=>{const b=e.target.closest('[data-open-source]');if(!b)return;loadMushafSpread(Number(b.dataset.openSource));$('mushafViewer').scrollIntoView({behavior:'smooth',block:'start'})});
+
 fetch('./data/mutashabihat.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d&&Array.isArray(d.groups)){mutaGroups=d.groups;renderMuta();$('mStatus').textContent='تم تحميل '+mutaGroups.length+' مجموعة من ملف البيانات النصي.'}}).catch(()=>{$('mStatus').textContent='تعمل البيانات المدمجة داخل الصفحة. انشر الموقع عبر GitHub Pages لتحديث البيانات من ملف JSON.'});
 
 const names=[
