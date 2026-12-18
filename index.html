@@ -246,11 +246,9 @@ async function loadOcrPages(){
  if(ocrLoading)return ocrLoading;
  ocrLoading=(async()=>{
    $('ocrStatus').textContent='جارٍ تحميل تفريغ الصفحات الـ604...';
-   const response=await fetch('./data/ocr-pages.json.gz.b64',{cache:'force-cache'});
-   if(!response.ok)throw new Error('OCR data file not found');
-   const b64=(await response.text()).trim();
-   const binary=atob(b64),bytes=new Uint8Array(binary.length);
-   for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+   const response=await fetch('./data/ocr-pages.json.gz',{cache:'force-cache'});
+   if(!response.ok)throw new Error('يجب إضافة الملف data/ocr-pages.json.gz إلى المستودع أولًا');
+   const bytes=new Uint8Array(await response.arrayBuffer());
    if(!('DecompressionStream' in window))throw new Error('المتصفح لا يدعم فك ضغط بيانات التفريغ');
    const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
    const text=await new Response(stream).text();
