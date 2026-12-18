@@ -96,7 +96,11 @@ function renderMuta(){
  const q=norm($('mQuery').value),page=$('sourcePage').value,type=$('groupType').value;
  const arr=mutaGroups.filter(g=>(!page||String(g.sourcePdfPage)===page)&&(!type||g.type===type)&&(!q||norm(g.heading+' '+g.type+' '+g.references.map(r=>r.surah+' '+r.ayah+' '+r.excerpt).join(' ')).includes(q)));
  $('mCount').textContent=arr.length+' مجموعة';
- if(!arr.length){$('mResults').innerHTML='<div class="empty">لا توجد نتائج مطابقة في البيانات المفرغة.</div>';return}
+ if(!arr.length){
+   const pageRecord=sourcePageManifest.find(p=>String(p.sourcePdfPage)===page);
+   $('mResults').innerHTML='<div class="empty">'+(pageRecord?'هذه الصفحة لم تُفرّغ متشابهاتها بعد.':'لا توجد نتائج مطابقة في البيانات المفرغة.')+'</div>';
+   return;
+ }
  $('mResults').innerHTML=arr.map(g=>'<article class="muta-group"><h3>'+esc(g.heading)+'</h3><div class="muta-meta">'+esc(g.type)+' · صفحة المصدر PDF '+g.sourcePdfPage+' · صفحة المصحف '+g.mushafPage+' · '+g.references.length+' موضع</div><div class="ref-list">'+g.references.map(r=>'<div class="ref-item"><strong>سورة '+esc(r.surah)+' — الآية '+r.ayah+'</strong><div class="ref-excerpt">'+esc(r.excerpt)+'</div></div>').join('')+'</div></article>').join('');
 }
 $('mSearch').onclick=renderMuta;$('mQuery').addEventListener('keydown',e=>{if(e.key==='Enter')renderMuta()});$('mClear').onclick=()=>{$('mQuery').value='';$('sourcePage').value='';$('groupType').value='';renderMuta()};$('showAll').onclick=()=>{$('mQuery').value='';$('sourcePage').value='';$('groupType').value='';renderMuta()};
@@ -109,6 +113,7 @@ function renderCoverage(){
  $('coverageText').textContent='تم إدخال مجموعات جزئية من '+done+' صفحات من أصل '+total+' صفحة مصدرية ('+pct.toFixed(2)+'%). الصفحات الأخرى لم تُفرّغ بعد.';
  $('coverageFill').style.width=pct+'%';
  $('sourcePageJump').innerHTML='<option value="">اختر رقم صفحة PDF من 9 إلى 612</option>'+sourcePageManifest.map(p=>'<option value="'+p.sourcePdfPage+'">PDF '+p.sourcePdfPage+' — صفحة المصحف '+p.mushafPage+'</option>').join('');
+ $('sourcePage').innerHTML='<option value="">كل صفحات المصدر المفرغة</option>'+sourcePageManifest.map(p=>'<option value="'+p.sourcePdfPage+'">PDF '+p.sourcePdfPage+' — '+(p.status==="partial_transcription"?"تفريغ جزئي":"لم تُفرّغ بعد")+'</option>').join('');
 }
 $('jumpSource').onclick=()=>{
  const n=Number($('sourcePageJump').value);
