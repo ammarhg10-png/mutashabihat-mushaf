@@ -13,7 +13,7 @@
 <section class="panel"><h2>شرح رموز المصدر</h2><div class="legend" id="legend"></div></section>
 <section class="panel"><h2>حالة التوثيق</h2><p style="color:var(--muted);margin:0">المعروض حاليًا تفريغ نصي من هوامش صفحات المصدر 9 و10، مع شرح الرموز من الصفحة 8. لا يمثل تفريغ الكتاب كاملًا. الاقتباسات المقتضبة المنتهية بعلامة الحذف لم تُستكمل بالتخمين.</p><p style="color:var(--gold);margin-bottom:0">صفحة المصحف = صفحة PDF − 8.</p></section><footer>بيانات المتشابهات · كتاب الزهروان · إصدار نصي دون صور</footer></main>
 <script>
-const norm=s=>String(s||'').normalize('NFKC').replace(/[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ـ/g,'').replace(/\\s+/g,' ').trim();
+const norm=s=>String(s||'').normalize('NFKC').replace(/[\u064B-\u065F\u0670\u06D6-\u06ED]/g,'').replace(/[إأآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ـ/g,'').replace(/\s+/g,' ').trim();
 let groups=[];const $=id=>document.getElementById(id);
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function render(list){$('count').textContent=list.length+' مجموعة';if(!list.length){$('results').innerHTML='<div class="empty">لا توجد نتائج في البيانات النصية المفرغة حاليًا.</div>';return}$('results').innerHTML=list.map(g=>'<article class="group"><h3>'+esc(g.heading)+'</h3><div class="meta">صفحة المصدر PDF: '+g.sourcePdfPage+' · صفحة المصحف المقابلة: '+g.mushafPage+' · '+g.references.length+' موضع</div><div class="refs">'+g.references.map(r=>'<div class="ref"><strong>سورة '+esc(r.surah)+' — الآية '+r.ayah+'</strong><div class="excerpt">'+esc(r.excerpt)+'</div></div>').join('')+'</div></article>').join('')}
