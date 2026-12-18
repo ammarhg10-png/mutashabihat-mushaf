@@ -22,4228 +22,5444 @@
       "mushafPage": 1,
       "status": "partial_transcription",
       "transcribedGroups": 5,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 10,
       "mushafPage": 2,
       "status": "partial_transcription",
       "transcribedGroups": 6,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 11,
       "mushafPage": 3,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 12,
       "mushafPage": 4,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 13,
       "mushafPage": 5,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 14,
       "mushafPage": 6,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 15,
       "mushafPage": 7,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 16,
       "mushafPage": 8,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 17,
       "mushafPage": 9,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 18,
       "mushafPage": 10,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 19,
       "mushafPage": 11,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 20,
       "mushafPage": 12,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 21,
       "mushafPage": 13,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 22,
       "mushafPage": 14,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 23,
       "mushafPage": 15,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 24,
       "mushafPage": 16,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 25,
       "mushafPage": 17,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 26,
       "mushafPage": 18,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 27,
       "mushafPage": 19,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 28,
       "mushafPage": 20,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 29,
       "mushafPage": 21,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 30,
       "mushafPage": 22,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 31,
       "mushafPage": 23,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 32,
       "mushafPage": 24,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 33,
       "mushafPage": 25,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 34,
       "mushafPage": 26,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 35,
       "mushafPage": 27,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 36,
       "mushafPage": 28,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 37,
       "mushafPage": 29,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 38,
       "mushafPage": 30,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 39,
       "mushafPage": 31,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 40,
       "mushafPage": 32,
       "status": "partial_transcription",
       "transcribedGroups": 5,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 41,
       "mushafPage": 33,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 42,
       "mushafPage": 34,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 43,
       "mushafPage": 35,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 44,
       "mushafPage": 36,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 45,
       "mushafPage": 37,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 46,
       "mushafPage": 38,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 47,
       "mushafPage": 39,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 48,
       "mushafPage": 40,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 49,
       "mushafPage": 41,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 50,
       "mushafPage": 42,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 51,
       "mushafPage": 43,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 52,
       "mushafPage": 44,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 53,
       "mushafPage": 45,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 54,
       "mushafPage": 46,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 55,
       "mushafPage": 47,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 56,
       "mushafPage": 48,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 57,
       "mushafPage": 49,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 58,
       "mushafPage": 50,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 59,
       "mushafPage": 51,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 60,
       "mushafPage": 52,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 61,
       "mushafPage": 53,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 62,
       "mushafPage": 54,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 63,
       "mushafPage": 55,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 64,
       "mushafPage": 56,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 65,
       "mushafPage": 57,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 66,
       "mushafPage": 58,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 67,
       "mushafPage": 59,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 68,
       "mushafPage": 60,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 69,
       "mushafPage": 61,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 70,
       "mushafPage": 62,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 71,
       "mushafPage": 63,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 72,
       "mushafPage": 64,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 73,
       "mushafPage": 65,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 74,
       "mushafPage": 66,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 75,
       "mushafPage": 67,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 76,
       "mushafPage": 68,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 77,
       "mushafPage": 69,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 78,
       "mushafPage": 70,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 79,
       "mushafPage": 71,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 80,
       "mushafPage": 72,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 81,
       "mushafPage": 73,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 82,
       "mushafPage": 74,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 83,
       "mushafPage": 75,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 84,
       "mushafPage": 76,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 85,
       "mushafPage": 77,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 86,
       "mushafPage": 78,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 87,
       "mushafPage": 79,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 88,
       "mushafPage": 80,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 89,
       "mushafPage": 81,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 90,
       "mushafPage": 82,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 91,
       "mushafPage": 83,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 92,
       "mushafPage": 84,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 93,
       "mushafPage": 85,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 94,
       "mushafPage": 86,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 95,
       "mushafPage": 87,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 96,
       "mushafPage": 88,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 97,
       "mushafPage": 89,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 98,
       "mushafPage": 90,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 99,
       "mushafPage": 91,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 100,
       "mushafPage": 92,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 101,
       "mushafPage": 93,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 102,
       "mushafPage": 94,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 103,
       "mushafPage": 95,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 104,
       "mushafPage": 96,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 105,
       "mushafPage": 97,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 106,
       "mushafPage": 98,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 107,
       "mushafPage": 99,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 108,
       "mushafPage": 100,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 109,
       "mushafPage": 101,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 110,
       "mushafPage": 102,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 111,
       "mushafPage": 103,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 112,
       "mushafPage": 104,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 113,
       "mushafPage": 105,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 114,
       "mushafPage": 106,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 115,
       "mushafPage": 107,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 116,
       "mushafPage": 108,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 117,
       "mushafPage": 109,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 118,
       "mushafPage": 110,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 119,
       "mushafPage": 111,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 120,
       "mushafPage": 112,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 121,
       "mushafPage": 113,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 122,
       "mushafPage": 114,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 123,
       "mushafPage": 115,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 124,
       "mushafPage": 116,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 125,
       "mushafPage": 117,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 126,
       "mushafPage": 118,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 127,
       "mushafPage": 119,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 128,
       "mushafPage": 120,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 129,
       "mushafPage": 121,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 130,
       "mushafPage": 122,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 131,
       "mushafPage": 123,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 132,
       "mushafPage": 124,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 133,
       "mushafPage": 125,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 134,
       "mushafPage": 126,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 135,
       "mushafPage": 127,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 136,
       "mushafPage": 128,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 137,
       "mushafPage": 129,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 138,
       "mushafPage": 130,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 139,
       "mushafPage": 131,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 140,
       "mushafPage": 132,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 141,
       "mushafPage": 133,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 142,
       "mushafPage": 134,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 143,
       "mushafPage": 135,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 144,
       "mushafPage": 136,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 145,
       "mushafPage": 137,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 146,
       "mushafPage": 138,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 147,
       "mushafPage": 139,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 148,
       "mushafPage": 140,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 149,
       "mushafPage": 141,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 150,
       "mushafPage": 142,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 151,
       "mushafPage": 143,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 152,
       "mushafPage": 144,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 153,
       "mushafPage": 145,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 154,
       "mushafPage": 146,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 155,
       "mushafPage": 147,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 156,
       "mushafPage": 148,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 157,
       "mushafPage": 149,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 158,
       "mushafPage": 150,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 159,
       "mushafPage": 151,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 160,
       "mushafPage": 152,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 161,
       "mushafPage": 153,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 162,
       "mushafPage": 154,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 163,
       "mushafPage": 155,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 164,
       "mushafPage": 156,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 165,
       "mushafPage": 157,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 166,
       "mushafPage": 158,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 167,
       "mushafPage": 159,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 168,
       "mushafPage": 160,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 169,
       "mushafPage": 161,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 170,
       "mushafPage": 162,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 171,
       "mushafPage": 163,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 172,
       "mushafPage": 164,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 173,
       "mushafPage": 165,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 174,
       "mushafPage": 166,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 175,
       "mushafPage": 167,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 176,
       "mushafPage": 168,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 177,
       "mushafPage": 169,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 178,
       "mushafPage": 170,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 179,
       "mushafPage": 171,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 180,
       "mushafPage": 172,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 181,
       "mushafPage": 173,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 182,
       "mushafPage": 174,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 183,
       "mushafPage": 175,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 184,
       "mushafPage": 176,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 185,
       "mushafPage": 177,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 186,
       "mushafPage": 178,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 187,
       "mushafPage": 179,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 188,
       "mushafPage": 180,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 189,
       "mushafPage": 181,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 190,
       "mushafPage": 182,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 191,
       "mushafPage": 183,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 192,
       "mushafPage": 184,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 193,
       "mushafPage": 185,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 194,
       "mushafPage": 186,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 195,
       "mushafPage": 187,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 196,
       "mushafPage": 188,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 197,
       "mushafPage": 189,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 198,
       "mushafPage": 190,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 199,
       "mushafPage": 191,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 200,
       "mushafPage": 192,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 201,
       "mushafPage": 193,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 202,
       "mushafPage": 194,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 203,
       "mushafPage": 195,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 204,
       "mushafPage": 196,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 205,
       "mushafPage": 197,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 206,
       "mushafPage": 198,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 207,
       "mushafPage": 199,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 208,
       "mushafPage": 200,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 209,
       "mushafPage": 201,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 210,
       "mushafPage": 202,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 211,
       "mushafPage": 203,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 212,
       "mushafPage": 204,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 213,
       "mushafPage": 205,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 214,
       "mushafPage": 206,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 215,
       "mushafPage": 207,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 216,
       "mushafPage": 208,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 217,
       "mushafPage": 209,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 218,
       "mushafPage": 210,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 219,
       "mushafPage": 211,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 220,
       "mushafPage": 212,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 221,
       "mushafPage": 213,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 222,
       "mushafPage": 214,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 223,
       "mushafPage": 215,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 224,
       "mushafPage": 216,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 225,
       "mushafPage": 217,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 226,
       "mushafPage": 218,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 227,
       "mushafPage": 219,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 228,
       "mushafPage": 220,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 229,
       "mushafPage": 221,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 230,
       "mushafPage": 222,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 231,
       "mushafPage": 223,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 232,
       "mushafPage": 224,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 233,
       "mushafPage": 225,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 234,
       "mushafPage": 226,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 235,
       "mushafPage": 227,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 236,
       "mushafPage": 228,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 237,
       "mushafPage": 229,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 238,
       "mushafPage": 230,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 239,
       "mushafPage": 231,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 240,
       "mushafPage": 232,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 241,
       "mushafPage": 233,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 242,
       "mushafPage": 234,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 243,
       "mushafPage": 235,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 244,
       "mushafPage": 236,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 245,
       "mushafPage": 237,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 246,
       "mushafPage": 238,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 247,
       "mushafPage": 239,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 248,
       "mushafPage": 240,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 249,
       "mushafPage": 241,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 250,
       "mushafPage": 242,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 251,
       "mushafPage": 243,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 252,
       "mushafPage": 244,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 253,
       "mushafPage": 245,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 254,
       "mushafPage": 246,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 255,
       "mushafPage": 247,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 256,
       "mushafPage": 248,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 257,
       "mushafPage": 249,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 258,
       "mushafPage": 250,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 259,
       "mushafPage": 251,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 260,
       "mushafPage": 252,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 261,
       "mushafPage": 253,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 262,
       "mushafPage": 254,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 263,
       "mushafPage": 255,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 264,
       "mushafPage": 256,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 265,
       "mushafPage": 257,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 266,
       "mushafPage": 258,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 267,
       "mushafPage": 259,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 268,
       "mushafPage": 260,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 269,
       "mushafPage": 261,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 270,
       "mushafPage": 262,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 271,
       "mushafPage": 263,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 272,
       "mushafPage": 264,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 273,
       "mushafPage": 265,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 274,
       "mushafPage": 266,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 275,
       "mushafPage": 267,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 276,
       "mushafPage": 268,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 277,
       "mushafPage": 269,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 278,
       "mushafPage": 270,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 279,
       "mushafPage": 271,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 280,
       "mushafPage": 272,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 281,
       "mushafPage": 273,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 282,
       "mushafPage": 274,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 283,
       "mushafPage": 275,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 284,
       "mushafPage": 276,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 285,
       "mushafPage": 277,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 286,
       "mushafPage": 278,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 287,
       "mushafPage": 279,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 288,
       "mushafPage": 280,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 289,
       "mushafPage": 281,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 290,
       "mushafPage": 282,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 291,
       "mushafPage": 283,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 292,
       "mushafPage": 284,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 293,
       "mushafPage": 285,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 294,
       "mushafPage": 286,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 295,
       "mushafPage": 287,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 296,
       "mushafPage": 288,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 297,
       "mushafPage": 289,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 298,
       "mushafPage": 290,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 299,
       "mushafPage": 291,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 300,
       "mushafPage": 292,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 301,
       "mushafPage": 293,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 302,
       "mushafPage": 294,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 303,
       "mushafPage": 295,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 304,
       "mushafPage": 296,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 305,
       "mushafPage": 297,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 306,
       "mushafPage": 298,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 307,
       "mushafPage": 299,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 308,
       "mushafPage": 300,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 309,
       "mushafPage": 301,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 310,
       "mushafPage": 302,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 311,
       "mushafPage": 303,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 312,
       "mushafPage": 304,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 313,
       "mushafPage": 305,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 314,
       "mushafPage": 306,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 315,
       "mushafPage": 307,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 316,
       "mushafPage": 308,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 317,
       "mushafPage": 309,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 318,
       "mushafPage": 310,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 319,
       "mushafPage": 311,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 320,
       "mushafPage": 312,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 321,
       "mushafPage": 313,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 322,
       "mushafPage": 314,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 323,
       "mushafPage": 315,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 324,
       "mushafPage": 316,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 325,
       "mushafPage": 317,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 326,
       "mushafPage": 318,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 327,
       "mushafPage": 319,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 328,
       "mushafPage": 320,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 329,
       "mushafPage": 321,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 330,
       "mushafPage": 322,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 331,
       "mushafPage": 323,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 332,
       "mushafPage": 324,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 333,
       "mushafPage": 325,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 334,
       "mushafPage": 326,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 335,
       "mushafPage": 327,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 336,
       "mushafPage": 328,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 337,
       "mushafPage": 329,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 338,
       "mushafPage": 330,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 339,
       "mushafPage": 331,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 340,
       "mushafPage": 332,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 341,
       "mushafPage": 333,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 342,
       "mushafPage": 334,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 343,
       "mushafPage": 335,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 344,
       "mushafPage": 336,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 345,
       "mushafPage": 337,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 346,
       "mushafPage": 338,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 347,
       "mushafPage": 339,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 348,
       "mushafPage": 340,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 349,
       "mushafPage": 341,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 350,
       "mushafPage": 342,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 351,
       "mushafPage": 343,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 352,
       "mushafPage": 344,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 353,
       "mushafPage": 345,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 354,
       "mushafPage": 346,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 355,
       "mushafPage": 347,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 356,
       "mushafPage": 348,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 357,
       "mushafPage": 349,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 358,
       "mushafPage": 350,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 359,
       "mushafPage": 351,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 360,
       "mushafPage": 352,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 361,
       "mushafPage": 353,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 362,
       "mushafPage": 354,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 363,
       "mushafPage": 355,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 364,
       "mushafPage": 356,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 365,
       "mushafPage": 357,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 366,
       "mushafPage": 358,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 367,
       "mushafPage": 359,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 368,
       "mushafPage": 360,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 369,
       "mushafPage": 361,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 370,
       "mushafPage": 362,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 371,
       "mushafPage": 363,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 372,
       "mushafPage": 364,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 373,
       "mushafPage": 365,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 374,
       "mushafPage": 366,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 375,
       "mushafPage": 367,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 376,
       "mushafPage": 368,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 377,
       "mushafPage": 369,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 378,
       "mushafPage": 370,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 379,
       "mushafPage": 371,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 380,
       "mushafPage": 372,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 381,
       "mushafPage": 373,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 382,
       "mushafPage": 374,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 383,
       "mushafPage": 375,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 384,
       "mushafPage": 376,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 385,
       "mushafPage": 377,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 386,
       "mushafPage": 378,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 387,
       "mushafPage": 379,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 388,
       "mushafPage": 380,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 389,
       "mushafPage": 381,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 390,
       "mushafPage": 382,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 391,
       "mushafPage": 383,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 392,
       "mushafPage": 384,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 393,
       "mushafPage": 385,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 394,
       "mushafPage": 386,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 395,
       "mushafPage": 387,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 396,
       "mushafPage": 388,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 397,
       "mushafPage": 389,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 398,
       "mushafPage": 390,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 399,
       "mushafPage": 391,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 400,
       "mushafPage": 392,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 401,
       "mushafPage": 393,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 402,
       "mushafPage": 394,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 403,
       "mushafPage": 395,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 404,
       "mushafPage": 396,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 405,
       "mushafPage": 397,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 406,
       "mushafPage": 398,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 407,
       "mushafPage": 399,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 408,
       "mushafPage": 400,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 409,
       "mushafPage": 401,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 410,
       "mushafPage": 402,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 411,
       "mushafPage": 403,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 412,
       "mushafPage": 404,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 413,
       "mushafPage": 405,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 414,
       "mushafPage": 406,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 415,
       "mushafPage": 407,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 416,
       "mushafPage": 408,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 417,
       "mushafPage": 409,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 418,
       "mushafPage": 410,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 419,
       "mushafPage": 411,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 420,
       "mushafPage": 412,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 421,
       "mushafPage": 413,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 422,
       "mushafPage": 414,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 423,
       "mushafPage": 415,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 424,
       "mushafPage": 416,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 425,
       "mushafPage": 417,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 426,
       "mushafPage": 418,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 427,
       "mushafPage": 419,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 428,
       "mushafPage": 420,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 429,
       "mushafPage": 421,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 430,
       "mushafPage": 422,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 431,
       "mushafPage": 423,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 432,
       "mushafPage": 424,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 433,
       "mushafPage": 425,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 434,
       "mushafPage": 426,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 435,
       "mushafPage": 427,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 436,
       "mushafPage": 428,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 437,
       "mushafPage": 429,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 438,
       "mushafPage": 430,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 439,
       "mushafPage": 431,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 440,
       "mushafPage": 432,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 441,
       "mushafPage": 433,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 442,
       "mushafPage": 434,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 443,
       "mushafPage": 435,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 444,
       "mushafPage": 436,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 445,
       "mushafPage": 437,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 446,
       "mushafPage": 438,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 447,
       "mushafPage": 439,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 448,
       "mushafPage": 440,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 449,
       "mushafPage": 441,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 450,
       "mushafPage": 442,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 451,
       "mushafPage": 443,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 452,
       "mushafPage": 444,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 453,
       "mushafPage": 445,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 454,
       "mushafPage": 446,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 455,
       "mushafPage": 447,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 456,
       "mushafPage": 448,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 457,
       "mushafPage": 449,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 458,
       "mushafPage": 450,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 459,
       "mushafPage": 451,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 460,
       "mushafPage": 452,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 461,
       "mushafPage": 453,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 462,
       "mushafPage": 454,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 463,
       "mushafPage": 455,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 464,
       "mushafPage": 456,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 465,
       "mushafPage": 457,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 466,
       "mushafPage": 458,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 467,
       "mushafPage": 459,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 468,
       "mushafPage": 460,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 469,
       "mushafPage": 461,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 470,
       "mushafPage": 462,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 471,
       "mushafPage": 463,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 472,
       "mushafPage": 464,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 473,
       "mushafPage": 465,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 474,
       "mushafPage": 466,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 475,
       "mushafPage": 467,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 476,
       "mushafPage": 468,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 477,
       "mushafPage": 469,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 478,
       "mushafPage": 470,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 479,
       "mushafPage": 471,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 480,
       "mushafPage": 472,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 481,
       "mushafPage": 473,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 482,
       "mushafPage": 474,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 483,
       "mushafPage": 475,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 484,
       "mushafPage": 476,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 485,
       "mushafPage": 477,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 486,
       "mushafPage": 478,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 487,
       "mushafPage": 479,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 488,
       "mushafPage": 480,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 489,
       "mushafPage": 481,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 490,
       "mushafPage": 482,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 491,
       "mushafPage": 483,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 492,
       "mushafPage": 484,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 493,
       "mushafPage": 485,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 494,
       "mushafPage": 486,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 495,
       "mushafPage": 487,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 496,
       "mushafPage": 488,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 497,
       "mushafPage": 489,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 498,
       "mushafPage": 490,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 499,
       "mushafPage": 491,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 500,
       "mushafPage": 492,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 501,
       "mushafPage": 493,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 502,
       "mushafPage": 494,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 503,
       "mushafPage": 495,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 504,
       "mushafPage": 496,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 505,
       "mushafPage": 497,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 506,
       "mushafPage": 498,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 507,
       "mushafPage": 499,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 508,
       "mushafPage": 500,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 509,
       "mushafPage": 501,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 510,
       "mushafPage": 502,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 511,
       "mushafPage": 503,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 512,
       "mushafPage": 504,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 513,
       "mushafPage": 505,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 514,
       "mushafPage": 506,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 515,
       "mushafPage": 507,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 516,
       "mushafPage": 508,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 517,
       "mushafPage": 509,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 518,
       "mushafPage": 510,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 519,
       "mushafPage": 511,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 520,
       "mushafPage": 512,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 521,
       "mushafPage": 513,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 522,
       "mushafPage": 514,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 523,
       "mushafPage": 515,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 524,
       "mushafPage": 516,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 525,
       "mushafPage": 517,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 526,
       "mushafPage": 518,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 527,
       "mushafPage": 519,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 528,
       "mushafPage": 520,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 529,
       "mushafPage": 521,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 530,
       "mushafPage": 522,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 531,
       "mushafPage": 523,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 532,
       "mushafPage": 524,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 533,
       "mushafPage": 525,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 534,
       "mushafPage": 526,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 535,
       "mushafPage": 527,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 536,
       "mushafPage": 528,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 537,
       "mushafPage": 529,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 538,
       "mushafPage": 530,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 539,
       "mushafPage": 531,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 540,
       "mushafPage": 532,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 541,
       "mushafPage": 533,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 542,
       "mushafPage": 534,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 543,
       "mushafPage": 535,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 544,
       "mushafPage": 536,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 545,
       "mushafPage": 537,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 546,
       "mushafPage": 538,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 547,
       "mushafPage": 539,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 548,
       "mushafPage": 540,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 549,
       "mushafPage": 541,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 550,
       "mushafPage": 542,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 551,
       "mushafPage": 543,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 552,
       "mushafPage": 544,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 553,
       "mushafPage": 545,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 554,
       "mushafPage": 546,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 555,
       "mushafPage": 547,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 556,
       "mushafPage": 548,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 557,
       "mushafPage": 549,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 558,
       "mushafPage": 550,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 559,
       "mushafPage": 551,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 560,
       "mushafPage": 552,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 561,
       "mushafPage": 553,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 562,
       "mushafPage": 554,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 563,
       "mushafPage": 555,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 564,
       "mushafPage": 556,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 565,
       "mushafPage": 557,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 566,
       "mushafPage": 558,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 567,
       "mushafPage": 559,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 568,
       "mushafPage": 560,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 569,
       "mushafPage": 561,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 570,
       "mushafPage": 562,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 571,
       "mushafPage": 563,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 572,
       "mushafPage": 564,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 573,
       "mushafPage": 565,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 574,
       "mushafPage": 566,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 575,
       "mushafPage": 567,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 576,
       "mushafPage": 568,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 577,
       "mushafPage": 569,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 578,
       "mushafPage": 570,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 579,
       "mushafPage": 571,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 580,
       "mushafPage": 572,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 581,
       "mushafPage": 573,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 582,
       "mushafPage": 574,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 583,
       "mushafPage": 575,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 584,
       "mushafPage": 576,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 585,
       "mushafPage": 577,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 586,
       "mushafPage": 578,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 587,
       "mushafPage": 579,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 588,
       "mushafPage": 580,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 589,
       "mushafPage": 581,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 590,
       "mushafPage": 582,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 591,
       "mushafPage": 583,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 592,
       "mushafPage": 584,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 593,
       "mushafPage": 585,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 594,
       "mushafPage": 586,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 595,
       "mushafPage": 587,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 596,
       "mushafPage": 588,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 597,
       "mushafPage": 589,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 598,
       "mushafPage": 590,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 599,
       "mushafPage": 591,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 600,
       "mushafPage": 592,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 601,
       "mushafPage": 593,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 602,
       "mushafPage": 594,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 603,
       "mushafPage": 595,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 604,
       "mushafPage": 596,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 605,
       "mushafPage": 597,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 606,
       "mushafPage": 598,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 607,
       "mushafPage": 599,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 608,
       "mushafPage": 600,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 609,
       "mushafPage": 601,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 610,
       "mushafPage": 602,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 611,
       "mushafPage": 603,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     },
     {
       "sourcePdfPage": 612,
       "mushafPage": 604,
       "status": "not_transcribed",
       "transcribedGroups": 0,
-      "fullyReviewed": false
+      "fullyReviewed": false,
+      "ocrStatus": "machine_ocr_draft_available",
+      "manualReview": false
     }
-  ]
+  ],
+  "ocr": {
+    "engine": "Tesseract Arabic",
+    "output": "side and bottom margin text",
+    "pagesProcessed": 604,
+    "sourcePdfRange": "9-612",
+    "status": "machine_ocr_draft_not_verified",
+    "note": "Every source note page has OCR text. OCR can misread Arabic letters and verse numbers; raw OCR is searchable draft only, not a verified Quran citation."
+  }
 }
