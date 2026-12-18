@@ -134,7 +134,8 @@ function renderCoverage(){
  const done=sourcePageManifest.filter(p=>p.status==="partial_transcription").length;
  const total=sourcePageManifest.length||604;
  const pct=(done/total)*100;
- $('coverageText').textContent='تم إدخال مجموعات جزئية من '+done+' صفحات من أصل '+total+' صفحة مصدرية ('+pct.toFixed(2)+'%). الصفحات الأخرى لم تُفرّغ بعد.';
+ const ocrDone=sourcePageManifest.filter(p=>p.ocrStatus==="machine_ocr_draft_available").length;
+ $('coverageText').textContent='مسودة OCR موجودة لكل الصفحات: '+ocrDone+'/'+total+'. المجموعات المنظمة يدويًا جزئية في '+done+' صفحات فقط؛ الصفحات المعتمدة بعد المراجعة: 0.';
  $('coverageFill').style.width=pct+'%';
  $('sourcePageJump').innerHTML='<option value="">اختر رقم صفحة PDF من 9 إلى 612</option>'+sourcePageManifest.map(p=>'<option value="'+p.sourcePdfPage+'">PDF '+p.sourcePdfPage+' — صفحة المصحف '+p.mushafPage+'</option>').join('');
  $('sourcePage').innerHTML='<option value="">كل صفحات المصدر المفرغة</option>'+sourcePageManifest.map(p=>'<option value="'+p.sourcePdfPage+'">PDF '+p.sourcePdfPage+' — '+(p.status==="partial_transcription"?"تفريغ جزئي":"لم تُفرّغ بعد")+'</option>').join('');
