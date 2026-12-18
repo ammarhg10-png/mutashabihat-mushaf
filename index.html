@@ -34,7 +34,7 @@ button{font:inherit;cursor:pointer;border:0}.btn{background:var(--green);color:#
 .empty{text-align:center;color:var(--muted);padding:24px}
 footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid var(--border)}
 @media(max-width:650px){header{padding:30px 12px}.card{padding:15px}.ayah-text{font-size:1.35rem}.muta-group{padding:12px}}
-</style>
+.mushaf-spread{display:grid;grid-template-columns:1fr 1fr;gap:14px}.mushaf-page{background:#fffdf8;border:1px solid #e5dac0;border-top:4px solid var(--green);border-radius:14px;padding:16px}.mushaf-page h3{text-align:center;color:var(--green);margin:0 0 12px;border-bottom:1px solid #e5dac0;padding-bottom:8px}.mushaf-ayah{font-size:1.2rem;line-height:2.15;text-align:justify;margin:0 0 9px;color:#263238}.mushaf-ayah .verse-number{display:inline-flex;vertical-align:middle;width:28px;height:28px;min-width:28px;font-size:.8rem;margin:0 4px}.mushaf-surah{color:var(--green);font-weight:900;text-align:center;margin:10px 0}.mushaf-page-footer{text-align:center;color:var(--gold);font-weight:800;margin-top:10px;border-top:1px solid #e5dac0;padding-top:7px}@media(max-width:760px){.mushaf-spread{grid-template-columns:1fr}.mushaf-ayah{font-size:1.3rem}}</style>
 </head>
 <body>
 <header><h1>مصحف المتشابهات</h1><p>بحث في المتشابهات القرآنية — اعتمادًا على هوامش كتاب الزهروان</p></header>
@@ -48,6 +48,18 @@ footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid va
 <section class="card">
 <div class="search" style="align-items:center;justify-content:space-between"><h2 style="border:0;margin:0;padding:0">مجموعات المتشابهات</h2><span id="mCount" class="result-count">0 مجموعة</span></div>
 <div id="mResults" class="muta-results"><div class="empty">يتم تحميل البيانات...</div></div>
+</section>
+<section class="card" id="mushafViewer">
+<h2>عارض صفحات المصحف</h2>
+<p class="status">اختر صفحة من صفحات الهوامش في كتاب الزهروان؛ سيعرض الموقع صفحة المصحف المقابلة والصفحة التي تليها كنص قرآني عثماني.</p>
+<div class="search">
+<button class="btn alt" id="prevSourcePage">السابق</button>
+<input id="viewerSourcePage" type="number" min="9" max="612" value="9" aria-label="رقم صفحة PDF">
+<button class="btn" id="openSourcePage">عرض الصفحة</button>
+<button class="btn alt" id="nextSourcePage">التالي</button>
+</div>
+<div id="viewerStatus" class="status">صفحة PDF 9 تقابل صفحة المصحف 1.</div>
+<div id="mushafSpread" class="muta-results"><div class="empty">اضغط «عرض الصفحة» لتحميل صفحة المصحف والصفحة التالية.</div></div>
 </section>
 <section class="card" id="sourceCoverage">
 <h2>فهرس صفحات المصدر وتقدم التفريغ</h2>
@@ -127,6 +139,43 @@ $('jumpSource').onclick=()=>{
 fetch('./data/source-pages.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{sourcePageManifest=d.pages||[];renderCoverage()}).catch(()=>{$('coverageText').textContent='تعذر تحميل فهرس الصفحات.'});
 $('legend').innerHTML=legendFallback.symbols.map(x=>'<article class="legend-item"><b>'+esc(x.name)+'</b><div>'+esc(x.description)+'</div><small style="color:var(--gold)">العلامة: '+esc(x.marker)+'</small></article>').join('');
 renderMuta();
+let currentSourcePdfPage=9;
+function escapeMushaf(s){return esc(s)}
+function renderMushafPage(pageNumber,ayahs){
+ let output='',lastSurah='';
+ for(const a of ayahs){
+   const sn=a.surah?.name||'';
+   if(sn!==lastSurah){output+='<div class="mushaf-surah">'+escapeMushaf(sn)+'</div>';lastSurah=sn;}
+   output+='<p class="mushaf-ayah">'+escapeMushaf(a.text)+' <span class="verse-number">'+a.numberInSurah+'</span></p>';
+ }
+ return '<article class="mushaf-page"><h3>صفحة المصحف '+pageNumber+'</h3>'+output+'<div class="mushaf-page-footer">'+pageNumber+'</div></article>';
+}
+async function loadMushafSpread(sourcePdfPage){
+ const input=$('viewerSourcePage');
+ const n=Math.max(9,Math.min(612,Number(sourcePdfPage)||9));
+ currentSourcePdfPage=n;input.value=n;
+ const mushafPage=n-8;
+ $('viewerStatus').textContent='جارٍ تحميل صفحة المصحف '+mushafPage+' والصفحة التالية...';
+ $('mushafSpread').innerHTML='<div class="empty">جارٍ تحميل الصفحتين بالتشكيل العثماني...</div>';
+ try{
+   const pages=[mushafPage,Math.min(604,mushafPage+1)];
+   const responses=await Promise.all(pages.map(p=>fetch('https://api.alquran.cloud/v1/page/'+p+'/quran-uthmani')));
+   if(responses.some(r=>!r.ok)) throw new Error('HTTP error');
+   const payloads=await Promise.all(responses.map(r=>r.json()));
+   if(payloads.some(x=>!x.data||!Array.isArray(x.data.ayahs))) throw new Error('Bad Quran page response');
+   const pageOne=renderMushafPage(mushafPage,payloads[0].data.ayahs);
+   const pageTwo=mushafPage<604?renderMushafPage(mushafPage+1,payloads[1].data.ayahs):'<article class="mushaf-page"><div class="empty">هذه آخر صفحة في المصحف.</div></article>';
+   $('mushafSpread').innerHTML='<div class="mushaf-spread">'+pageOne+pageTwo+'</div>';
+   $('viewerStatus').textContent='صفحة PDF '+n+' تقابل صفحة المصحف '+mushafPage+'، وتليها صفحة '+Math.min(604,mushafPage+1)+'.';
+ }catch(e){
+   $('viewerStatus').textContent='تعذر تحميل الصفحتين. تحقق من اتصال الإنترنت وحاول مرة أخرى.';
+   $('mushafSpread').innerHTML='<div class="empty">لم نتمكن من جلب نص المصحف من المصدر حاليًا.</div>';
+ }
+}
+$('openSourcePage').onclick=()=>loadMushafSpread($('viewerSourcePage').value);
+$('prevSourcePage').onclick=()=>loadMushafSpread(currentSourcePdfPage-1);
+$('nextSourcePage').onclick=()=>loadMushafSpread(currentSourcePdfPage+1);
+$('viewerSourcePage').addEventListener('keydown',e=>{if(e.key==='Enter')loadMushafSpread(e.target.value)});
 fetch('./data/mutashabihat.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d&&Array.isArray(d.groups)){mutaGroups=d.groups;renderMuta();$('mStatus').textContent='تم تحميل '+mutaGroups.length+' مجموعة من ملف البيانات النصي.'}}).catch(()=>{$('mStatus').textContent='تعمل البيانات المدمجة داخل الصفحة. انشر الموقع عبر GitHub Pages لتحديث البيانات من ملف JSON.'});
 
 const names=[
