@@ -48,20 +48,24 @@ footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid va
 <header><h1>مصحف المتشابهات</h1><p>بحث في المتشابهات القرآنية — اعتمادًا على هوامش كتاب الزهروان</p></header>
 <main class="container">
 <section class="card">
-<h2>البحث في المتشابهات</h2>
-<div class="search"><input id="mQuery" type="search" placeholder="اكتب كلمة أو عبارة أو اسم سورة..." autocomplete="off"><button class="btn" id="mSearch">بحث</button><button class="btn gold" id="mClear">مسح</button></div>
-<div class="muta-tools"><select id="sourcePage"><option value="">كل صفحات المصدر المفرغة</option><option value="9">صفحة المصدر 9 — الفاتحة</option><option value="10">صفحة المصدر 10 — البقرة</option><option value="40">صفحة المصدر 40</option></select><select id="groupType"><option value="">كل أنواع التشابه</option><option>مواضع متشابهة</option><option>مواضع متقاربة</option><option>فواتح السور</option></select><button class="btn" id="showAll">عرض جميع المجموعات</button></div>
-<div class="status" id="mStatus">جارٍ تحميل قاعدة المتشابهات...</div>
+<h2>البحث الشامل في القرآن والمتشابهات</h2>
+<div class="search"><input id="unifiedQuery" type="search" placeholder="اكتب كلمة أو عبارة أو اسم سورة للبحث في كل المحتوى..." autocomplete="off"><button class="btn" id="unifiedSearch">بحث شامل</button><button class="btn gold" id="unifiedClear">مسح</button></div>
+<div class="phrases" style="margin-top:14px"><button data-q="غفور رحيم">غَفُورٌ رَحِيمٌ</button><button data-q="عزيز حكيم">عَزِيزٌ حَكِيمٌ</button><button data-q="سميع عليم">سَمِيعٌ عَلِيمٌ</button><button data-q="تواب رحيم">التَّوَّابُ الرَّحِيمُ</button><button data-q="رؤوف رحيم">رَؤُوفٌ رَحِيمٌ</button><button data-q="عليم حكيم">عَلِيمٌ حَكِيمٌ</button><button data-q="قوي عزيز">قَوِيٌّ عَزِيزٌ</button><button data-q="عزيز حميد">عَزِيزٌ حَمِيدٌ</button></div>
+<div class="status" id="mStatus">البحث الواحد يشمل مجموعات المتشابهات والهوامش والآيات المتاحة.</div>
+<div style="display:none">
+<input id="mQuery" type="search"><button id="mSearch"></button><button id="mClear"></button>
+<select id="sourcePage"><option value="">كل الصفحات</option></select><select id="groupType"><option value="">كل الأنواع</option></select><button id="showAll"></button>
+</div>
 </section>
 <section class="card">
 <div class="search" style="align-items:center;justify-content:space-between"><h2 style="border:0;margin:0;padding:0">مجموعات المتشابهات</h2><span id="mCount" class="result-count">0 مجموعة</span></div>
 <div id="mResults" class="muta-results"><div class="empty">يتم تحميل البيانات...</div></div>
 </section>
 <section class="card" id="allNotesSearch">
-<h2>البحث في جميع صفحات المتشابهات</h2>
+<h2>مطابقات الهوامش المستخرجة آليًا</h2>
 <p class="status">بحث شامل في نصوص الهوامش المستخرجة من صفحات المصدر 9–612.</p>
 <div class="ocr-warning"><b>تنبيه الدقة:</b> هذا النص مستخرج آليًا من صور الصفحات، وقد يخطئ في الحروف أو أرقام الآيات. نستخدمه للعثور على موضع المعلومة في المصدر فقط، ولا نعتبره نصًا قرآنيًا معتمدًا ولا نلوّن آية بناءً عليه قبل المراجعة.</div>
-<div class="search"><input id="ocrQuery" type="search" placeholder="ابحث في جميع الهوامش..."><button class="btn" id="ocrSearchBtn">بحث شامل</button><button class="btn gold" id="ocrClearBtn">مسح</button></div>
+<div style="display:none"><input id="ocrQuery" type="search"><button id="ocrSearchBtn"></button><button id="ocrClearBtn"></button></div>
 <div id="ocrStatus" class="status">بيانات OCR الكاملة لم تُحمّل بعد.</div>
 <div id="ocrResults"><div class="empty">اكتب كلمة أو عبارة ثم اضغط «بحث شامل».</div></div>
 </section>
@@ -91,24 +95,16 @@ footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid va
 <h2>شرح رموز كتاب الزهروان</h2><div id="legend" class="legend-grid"></div>
 </section>
 <section class="card">
-<h2>البحث القرآني العام</h2>
-<div class="search"><input id="q" type="search" placeholder="اكتب كلمة أو جزءًا من آية مثل: غفور رحيم"><button class="btn" id="search">بحث</button><button class="btn gold" id="clear">مسح</button></div>
+<h2>نتائج البحث في الآيات القرآنية</h2>
+<div style="display:none"><input id="q" type="search"><button id="search"></button><button id="clear"></button></div>
 <p><button class="btn" id="load">تحميل المصحف كاملاً</button></p>
 <div id="progress" class="progress"><div class="bar"><div id="fill" class="fill"></div></div><div id="ptext" class="ptext">0%</div></div><div id="status" class="status"></div>
 <div id="results"><div class="empty">اكتب عبارة للبحث في الآيات.</div></div>
 </section>
 <section class="card">
-<h2>الصيغ القرآنية المقترنة</h2>
-<div class="phrases"><button data-q="غفور رحيم">غَفُورٌ رَحِيمٌ</button><button data-q="عزيز حكيم">عَزِيزٌ حَكِيمٌ</button><button data-q="سميع عليم">سَمِيعٌ عَلِيمٌ</button><button data-q="تواب رحيم">التَّوَّابُ الرَّحِيمُ</button><button data-q="رؤوف رحيم">رَؤُوفٌ رَحِيمٌ</button><button data-q="عليم حكيم">عَلِيمٌ حَكِيمٌ</button><button data-q="قوي عزيز">قَوِيٌّ عَزِيزٌ</button><button data-q="عزيز حميد">عَزِيزٌ حَمِيدٌ</button></div>
-</section>
-<section class="card">
-<h2>الأسماء الحسنى التسعة والتسعون</h2>
-<div class="table-wrap"><table><thead><tr><th>الرقم</th><th>الاسم</th><th>المعنى</th></tr></thead><tbody id="names"></tbody></table></div>
-</section>
-<section class="card">
-<h2>حدود التوثيق</h2>
-<div class="note">المجموعات الظاهرة هنا مفرغة يدويًا من صفحات الهوامش 9 و10 و40 فقط. هذا ليس تفريغًا كاملًا لجميع صفحات الكتاب. المقتطفات التي تنتهي بعلامة الحذف مقتطفات من الهامش وليست نصوصًا كاملة للآيات. لن يُفعّل التلوين الآلي لموضع قرآني إلا بعد مراجعة جميع الإحالات وربطها بنص المصحف.</div>
-<div class="status">قاعدة البيانات نصية فقط ولا تحتوي صورًا أو ملفات PDF. صفحة المصحف المقابلة = رقم صفحة PDF − 8.</div>
+<h2>حالة التفريغ والتحقق</h2>
+<div class="note">تم استخراج مسودة OCR عربية من هوامش جميع الصفحات الـ604. هذه المسودة قابلة للبحث لكنها قد تخطئ في الحروف وأرقام الآيات وأسماء السور؛ لذلك ليست مرجعًا قرآنيًا نهائيًا. المجموعات المنظمة المعتمدة مبدئيًا ما زالت محدودة وتحتاج مراجعة مستقلة قبل التلوين أو الحفظ.</div>
+<div class="status">صفحة المصحف المقابلة = رقم صفحة PDF − 8. زر عرض الآية يتحقق من تطابق المقتطف مع نص المصحف قبل فتح الصفحة.</div>
 </section>
 </main>
 <footer>مصحف المتشابهات · واجهة عربية · قاعدة نصية قابلة للتحديث</footer>
@@ -269,12 +265,41 @@ $('ocrSearchBtn').onclick=async()=>{const q=$('ocrQuery').value.trim();if(!q){$(
 $('ocrQuery').addEventListener('keydown',e=>{if(e.key==='Enter')$('ocrSearchBtn').click()});
 $('ocrClearBtn').onclick=()=>{$('ocrQuery').value='';$('ocrResults').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>'};
 $('ocrResults').addEventListener('click',e=>{const b=e.target.closest('[data-open-source]');if(!b)return;loadMushafSpread(Number(b.dataset.openSource));$('mushafViewer').scrollIntoView({behavior:'smooth',block:'start'})});
+async function runUnifiedSearch(){
+ const term=$('unifiedQuery').value.trim();
+ $('mQuery').value=term;$('ocrQuery').value=term;$('q').value=term;
+ if(!term){
+   $('mResults').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>';
+   $('ocrResults').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>';
+   $('results').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>';
+   $('mCount').textContent='0 مجموعة';
+   return;
+ }
+ renderMuta();
+ doSearch();
+ try{
+   const rows=await loadOcrPages();
+   renderOcrMatches(rows,term);
+ }catch(e){}
+ $('mStatus').textContent='اكتمل البحث في مجموعات المتشابهات والآيات، وتظهر مسودة OCR للهوامش عند توفر ملفها.';
+}
+$('unifiedSearch').onclick=runUnifiedSearch;
+$('unifiedQuery').addEventListener('keydown',e=>{if(e.key==='Enter')runUnifiedSearch()});
+$('unifiedClear').onclick=()=>{
+ $('unifiedQuery').value='';$('mQuery').value='';$('ocrQuery').value='';$('q').value='';
+ $('mResults').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>';
+ $('ocrResults').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>';
+ $('results').innerHTML='<div class="empty">اكتب كلمة أو عبارة للبحث.</div>';
+ $('mCount').textContent='0 مجموعة';$('ocrStatus').textContent='اكتب عبارة للبحث في الهوامش.';
+};
+document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{
+ $('unifiedQuery').value=b.dataset.q;
+ runUnifiedSearch();
+});
+
 
 fetch('./data/mutashabihat.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d&&Array.isArray(d.groups)){mutaGroups=d.groups;renderMuta();$('mStatus').textContent='تم تحميل '+mutaGroups.length+' مجموعة من ملف البيانات النصي.'}}).catch(()=>{$('mStatus').textContent='تعمل البيانات المدمجة داخل الصفحة. انشر الموقع عبر GitHub Pages لتحديث البيانات من ملف JSON.'});
 
-const names=[
-["اللَّه","المعبود بحق المستحق للعبادة"],["الرَّحْمَٰن","واسع الرحمة لجميع خلقه"],["الرَّحِيم","الرحيم بالمؤمنين"],["الْمَلِك","المالك المتصرف في خلقه"],["الْقُدُّوس","المنزه عن كل نقص"],["السَّلَام","السالم من كل نقص"],["الْمُؤْمِن","الذي يؤمّن عباده"],["الْمُهَيْمِن","الرقيب الحافظ"],["الْعَزِيز","الغالب الذي لا يغلب"],["الْجَبَّار","القاهر المصلح"],["الْمُتَكَبِّر","المتعالي عن صفات الخلق"],["الْخَالِق","موجد الخلق"],["الْبَارِئ","الذي خلق بلا مثال سابق"],["الْمُصَوِّر","معطي كل مخلوق صورته"],["الْغَفَّار","كثير المغفرة"],["الْقَهَّار","الغالب لكل شيء"],["الْوَهَّاب","كثير العطاء"],["الرَّزَّاق","رازق جميع خلقه"],["الْفَتَّاح","فاتح أبواب الخير والحاكم بالحق"],["الْعَلِيم","المحيط علمه بكل شيء"],["الْقَابِض","الذي يقبض بحكمته"],["الْبَاسِط","الذي يبسط الرزق"],["الْخَافِض","الذي يخفض بحكمته"],["الرَّافِع","الذي يرفع بفضله"],["الْمُعِزّ","مانح العزة"],["الْمُذِلّ","الذي يذل بعدله"],["السَّمِيع","الذي يسمع كل شيء"],["الْبَصِير","الذي يرى كل شيء"],["الْحَكَم","الحاكم بالحق"],["الْعَدْل","العادل المنزه عن الظلم"],["اللَّطِيف","الرفيق العالم بالدقائق"],["الْخَبِير","العالم بالخفايا"],["الْحَلِيم","الذي لا يعاجل بالعقوبة"],["الْعَظِيم","صاحب العظمة"],["الْغَفُور","كثير المغفرة"],["الشَّكُور","المثيب على القليل بالكثير"],["الْعَلِيّ","المتعالي"],["الْكَبِير","العظيم"],["الْحَفِيظ","الحافظ لكل شيء"],["الْمُقِيت","موصل الأقوات"],["الْحَسِيب","الكافي والمحاسب"],["الْجَلِيل","صاحب الجلال"],["الْكَرِيم","كثير الخير والكرم"],["الرَّقِيب","المطلع على الخلق"],["الْمُجِيب","مجيب دعاء الداعين"],["الْوَاسِع","واسع العلم والفضل"],["الْحَكِيم","واضع الأشياء مواضعها"],["الْوَدُود","المحب لعباده الصالحين"],["الْمَجِيد","العظيم الواسع الكرم"],["الْبَاعِث","باعث الخلق"],["الشَّهِيد","المطلع على كل شيء"],["الْحَق","الثابت الذي لا شك فيه"],["الْوَكِيل","الكافي لمن توكل عليه"],["الْقَوِيّ","كامل القوة"],["الْمَتِين","شديد القوة"],["الْوَلِيّ","ناصر المؤمنين"],["الْحَمِيد","المستحق لجميع المحامد"],["الْمُحْصِي","المحصي لكل شيء"],["الْمُبْدِئ","بادئ الخلق"],["الْمُعِيد","معيد الخلق"],["الْمُحْيِي","محيي الخلق"],["الْمُمِيت","مميت الخلق"],["الْحَيّ","الحي الذي لا يموت"],["الْقَيُّوم","القائم بنفسه المقيم لغيره"],["الْوَاجِد","الغني الذي لا يعوزه شيء"],["الْمَاجِد","الكامل في المجد"],["الْوَاحِد","المنفرد بالربوبية"],["الْأَحَد","الفرد الذي لا شريك له"],["الصَّمَد","السيد الكامل المقصود"],["الْقَادِر","المتمكن من كل شيء"],["الْمُقْتَدِر","كامل القدرة"],["الْمُقَدِّم","الذي يقدم من يشاء"],["الْمُؤَخِّر","الذي يؤخر من يشاء"],["الأوَّل","ليس قبله شيء"],["الآخِر","ليس بعده شيء"],["الظَّاهِر","العالي الظاهر بآياته"],["الْبَاطِن","المحيط بكل شيء علمًا"],["الْوَالِي","المتولي لتدبير خلقه"],["الْمُتَعَالِي","المتعالي عن صفات الخلق"],["الْبَرّ","كثير الإحسان"],["التَّوَّاب","كثير قبول التوبة"],["الْمُنْتَقِم","المعاقب بعدله"],["الْعَفُوّ","الماحي للذنوب"],["الرَّؤُوف","شديد الرحمة"],["مَالِكُ الْمُلْك","مالك الملك كله"],["ذُو الْجَلَالِ وَالإكْرَام","صاحب العظمة والكرم"],["الْمُقْسِط","العادل"],["الْجَامِع","الذي يجمع الخلق"],["الْغَنِيّ","المستغني عن خلقه"],["الْمُغْنِي","الذي يغني من يشاء"],["الْمَانِع","الذي يمنع بحكمته"],["الضَّار","المقدر للضر بحكمته"],["النَّافِع","المقدر للنفع"],["النُّور","منور السماوات والأرض"],["الْهَادِي","الهادي إلى الحق"],["الْبَدِيع","مبدع السماوات والأرض"],["الْبَاقِي","الدائم الذي لا يفنى"],["الْوَارِث","الباقي بعد فناء الخلق"],["الرَّشِيد","المرشد إلى الصواب"],["الصَّبُور","لا يعاجل بالعقوبة"]];
-$('names').innerHTML=names.map((n,i)=>'<tr><td>'+(i+1)+'</td><td class="name">'+esc(n[0])+'</td><td>'+esc(n[1])+'</td></tr>').join('');
 
 const ayahs=[
 ["البقرة",173,"إِنَّمَا حَرَّمَ عَلَيْكُمُ الْمَيْتَةَ وَالدَّمَ وَلَحْمَ الْخِنزِيرِ وَمَا أُهِلَّ بِهِ لِغَيْرِ اللَّهِ ۖ فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلَيْهِ ۚ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ"],
